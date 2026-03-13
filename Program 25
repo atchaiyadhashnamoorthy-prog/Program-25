@@ -1,0 +1,20 @@
+class Solution:
+    # Function to check if the array is sorted in non-decreasing order.
+    def isSorted(self, arr):
+        n = len(arr)
+        
+        # A list with 0 or 1 element is always sorted
+        if n <= 1:
+            return True
+            
+        # Iterate through the array and compare adjacent elements
+        for i in range(n - 1):
+            # If any element is greater than the next one, it's not sorted
+            if arr[i] > arr[i + 1]:
+                return False
+                
+        # If we get through the whole list, return True
+        return True
+
+# --- For Local Testing ---
+# sol = Solution()
